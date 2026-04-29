@@ -1,0 +1,41 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Rust / Tauri
+src-tauri/target
+
+# Build artifacts
+tsconfig.tsbuildinfo
+
+# Design assets (not for repo)
+design/
+/icon.jpg
+/icon1.png
+/icon2.png
+/icon3.png
+/icon4.png
+/icon5.png
+/star.jpg
+四款程序ICON设计方案*
